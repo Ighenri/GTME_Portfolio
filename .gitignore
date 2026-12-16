@@ -1,0 +1,19 @@
+# Private working files: source material for the site, not part of it
+/My Profile.md
+/my Profile.PNG
+/projects.md
+/workflow.png
+/Colors.png
+/n8n certificate *.jpeg
+/Henry_Igwe_Resume_GTM_Engineer.*
+/HTML_website_template.md
+/www.thetomidewilliams.com_index.html*
+
+# Secrets and temp
+.env
+credentials.json
+token.json
+.tmp/
+.claude/settings.local.json
+node_modules/
+.netlify/
