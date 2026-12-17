@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-- **Purpose:** Henry Igwe's GTM Engineer portfolio, to get hired as a GTM engineer. Live target: https://themechatron.com (domain registered at Qservers, DNS pointed to Netlify).
+- **Purpose:** Henry Igwe's GTM Engineer portfolio, to get hired as a GTM engineer. Live at https://themechatron.com (also guileless-beignet-2162ce.netlify.app). Domain registered at Qservers, but DNS is hosted by **Netlify DNS** (nameservers dns1-4.p06.nsone.net). Manage DNS records in Netlify, not in Qservers' DNS Manager: that zone is not used (Qservers' own ns19/ns20 never served it). HTTPS is a free auto-renewing Let's Encrypt cert from Netlify, so never use "Install custom certificate".
 - **Stack:** Plain HTML/CSS/JS, single page, no build step, no framework. Hosted on Netlify (deploys from GitHub `Ighenri`).
 - **Environment:** Windows / PowerShell. Python is NOT installed, so tools are PowerShell scripts. Node is available.
 
